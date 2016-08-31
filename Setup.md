@@ -9,5 +9,5 @@
 
 **4**. Нажимаем ок, подключаем пакет к проекту и перезапускаем среду
 [![Скриншот](https://pp.vk.me/c630018/v630018884/4af42/1Wn3pjZroa4.jpg)](https://pp.vk.me/c630018/v630018884/4af43/5WdC8uw9ueE.jpg)
-[![Скриншот](https://pp.vk.me/c630018/v630018884/4b313/N03x0oL_G-E.jpg)](https://pp.vk.me/c630018/v630018884/4b314/7hN_J0jM3Tw.jpg)
+[![Скриншот](https://pp.vk.me/c630018/v630018884/4b31b/OI24HXiPw4E.jpg)](https://pp.vk.me/c630018/v630018884/4b31c/cyUnKtP9cOo.jpg)
 
