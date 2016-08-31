@@ -19,3 +19,29 @@
 ```php
 use bundle\windows\Windows;
 ```
+
+# Обновление модуля
+1. Необходимо отключить модуль от всех форм
+![](https://pp.vk.me/c630018/v630018884/4b337/hR8xHjdLLGQ.jpg)
+
+2. Во вкладке **проект** удаляем модуль **Windows**
+[![Скриншот](https://pp.vk.me/c630018/v630018884/4b33e/IozSK3tnjvE.jpg)](https://pp.vk.me/c630018/v630018884/4b33f/36zBS8n8xUI.jpg)
+
+3. Открываем папку проекта и удаляем остатки модуля из проекта:
+```
+/src/.data/wsh/
+/src/app/modules/windows/
+```
+
+4. Use оставшиеся от модуля:
+```php
+use app\modules\Windows;
+use app\modules\windows\WSH; // Этот класс мог не использоваться
+```
+заменить на
+```php
+use bundle\windows\Windows;
+use bundle\windows\WindowsScriptHost as WSH; // Этот класс мог не использоваться
+```
+
+
