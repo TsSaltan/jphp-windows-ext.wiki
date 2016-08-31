@@ -1,5 +1,7 @@
-## Основной функционал
-#### Информация о железе
+# Основной функционал
+
+
+### Информация о железе
 ```php
 /**
  * --RU--
@@ -144,7 +146,7 @@ public static function getUUID();
 public static function scanNetwork()
 ```
 
-#### Информация о системе
+### Информация о системе
 ```php
 /**
  * --RU--
@@ -218,7 +220,7 @@ public static function getBootUptime();
 public static function getUptime();
 ```
 
-#### Работа с процессами
+### Работа с процессами
 ```php
 /**
  * --RU--
@@ -240,7 +242,7 @@ public static function taskKill($procName);
 public static function taskExists($procName);
 ```
 
-#### Работа с автозапуском
+### Работа с автозапуском
 ```php
 /**
  * --RU--
@@ -272,7 +274,7 @@ public static function startupCheck($path);
 public static function startupGet();
 ```
 
-#### Работа с реестром
+### Работа с реестром
 ```php
 /**
  * --RU--
