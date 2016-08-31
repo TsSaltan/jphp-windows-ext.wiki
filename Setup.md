@@ -11,3 +11,6 @@
 [![Скриншот](https://pp.vk.me/c630018/v630018884/4af42/1Wn3pjZroa4.jpg)](https://pp.vk.me/c630018/v630018884/4af43/5WdC8uw9ueE.jpg)
 [![Скриншот](https://pp.vk.me/c630018/v630018884/4b31b/OI24HXiPw4E.jpg)](https://pp.vk.me/c630018/v630018884/4b31c/cyUnKtP9cOo.jpg)
 
+**5** Если всё сделано правильно, во время написания кода появятся соответствующие подсказки
+![](https://pp.vk.me/c630018/v630018884/4b324/wmxiGBdL_I8.jpg)
+![](https://pp.vk.me/c630018/v630018884/4b32c/EMhf1MYDQ3M.jpg)
