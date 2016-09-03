@@ -8,7 +8,7 @@
 [![Скриншот](https://pp.vk.me/c630018/v630018884/4ad5a/4vBfXM4_Djg.jpg)](https://pp.vk.me/c630018/v630018884/4ad5b/1jI566viEno.jpg)
 
 **4**. Нажимаем ок, подключаем пакет к проекту и перезапускаем среду
-[![Скриншот](https://pp.vk.me/c630018/v630018884/4af42/1Wn3pjZroa4.jpg)](https://pp.vk.me/c630018/v630018884/4af43/5WdC8uw9ueE.jpg)
+[![Скриншот](https://pp.vk.me/c630018/v630018884/5140a/7aPPwU3JY_s.jpg)](https://pp.vk.me/c630018/v630018884/5140c/Wu63u_C4rH4.jpg)
 [![Скриншот](https://pp.vk.me/c630018/v630018884/4b31b/OI24HXiPw4E.jpg)](https://pp.vk.me/c630018/v630018884/4b31c/cyUnKtP9cOo.jpg)
 
 **5** Если всё сделано правильно, во время написания кода появятся соответствующие подсказки.
