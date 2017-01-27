@@ -1,5 +1,5 @@
 # Установка пакета
-**1**. [Скачиваем файл .dnbundle](https://github.com/TsSaltan/DevelNext-Windows/raw/bundle/build/dn-windows-bundle.dnbundle) или [собираем из исходников](https://github.com/jphp-compiler/develnext/blob/master/develnext-sdk/bundle/README.md)
+**1**. Скачиваем файл .dnbundle или [собираем из исходников](https://github.com/jphp-compiler/develnext/blob/master/develnext-sdk/bundle/README.md)
 
 **2**. Открываем в DevelNext свой проект. Во вкладке **проект** в разделе **пакеты** нажимаем **изменить**
 [![Скриншот](https://pp.vk.me/c630018/v630018884/4ad51/7p9zM3zk6wM.jpg)](https://pp.vk.me/c630018/v630018884/4ad52/UrywocG-ZhQ.jpg)
