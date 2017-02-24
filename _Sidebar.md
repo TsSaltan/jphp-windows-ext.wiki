@@ -7,3 +7,6 @@
 ## Классы пакета
 * [Windows](https://github.com/TsSaltan/DevelNext-Windows/wiki/Class-Windows/)
 * [WindowsScriptHost](https://github.com/TsSaltan/DevelNext-Windows/wiki/Class-WindowsScriptHost/)
+* [Registry](https://github.com/TsSaltan/DevelNext-Windows/wiki/Class-Registry/)
+* [Startup](https://github.com/TsSaltan/DevelNext-Windows/wiki/Class-Startup/)
+* [Task](https://github.com/TsSaltan/DevelNext-Windows/wiki/Class-Task/)
