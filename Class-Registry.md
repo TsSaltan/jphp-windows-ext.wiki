@@ -89,3 +89,37 @@ public function search($search, $recursive, $fullEqual);
  */
 public function searchValue($search, $recursive, $fullEqual);
 ```
+
+### Пример использования
+```php
+use bundle\windows\Registry;
+ 
+// Поиск по реестру
+foreach(Registry::of('HKEY_USERS')->search('S-1-5-21-*') as $item){ 
+    var_dump($item->path); 
+}
+/* output:
+string(55) "HKEY_USERS\S-1-5-21-4010451308-21402009-2175576964-1002"
+string(63) "HKEY_USERS\S-1-5-21-4010451308-21402009-2175576964-1002_Classes"
+*/
+ 
+$reg = new Registry('HKEY_CURRENT_USER\SOFTWARE\test_from_dn');
+$reg->create(); // создание ветви
+$reg->add('my_key', 'my_value'); // добавление записей
+$reg->add('my_key_2', 'my_value'); 
+$reg->add('my_new_key', 'my_new_value'); 
+ 
+// Поиск по значениям
+$search = $reg->searchValue('my_value');
+foreach($search as $items){
+	echo '[' . $items->path . "]\n";
+	foreach ($items as $item){
+		echo $item->key . ' = ' . $item->value . "\n";
+	}
+}
+/* output:
+[HKEY_CURRENT_USER\SOFTWARE\test_from_dn]
+my_key = my_value
+my_key_2 = my_value
+*/
+```
