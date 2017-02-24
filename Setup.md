@@ -1,5 +1,5 @@
 # Установка пакета
-**1**. Скачиваем файл .dnbundle или [собираем из исходников](https://github.com/jphp-compiler/develnext/blob/master/develnext-sdk/bundle/README.md)
+**1**. [Скачиваем файл](https://github.com/TsSaltan/DevelNext-Windows/releases/latest) .dnbundle или [собираем из исходников](https://github.com/jphp-compiler/develnext/blob/master/develnext-sdk/bundle/README.md)
 
 **2**. Открываем в DevelNext свой проект. Во вкладке **проект** в разделе **пакеты** нажимаем **изменить**
 [![Скриншот](https://pp.vk.me/c630018/v630018884/4ad51/7p9zM3zk6wM.jpg)](https://pp.vk.me/c630018/v630018884/4ad52/UrywocG-ZhQ.jpg)
@@ -14,36 +14,3 @@
 **5** Если всё сделано правильно, во время написания кода появятся соответствующие подсказки.
 ![](https://pp.vk.me/c630018/v630018884/4b324/wmxiGBdL_I8.jpg)
 ![](https://pp.vk.me/c630018/v630018884/4b32c/EMhf1MYDQ3M.jpg)
-
-**6** По необходимости прописываем **use**:
-```php
-use bundle\windows\Windows;
-```
-
-# Обновление модуля
-**1**. Необходимо отключить модуль от всех форм
-![](https://pp.vk.me/c630018/v630018884/4b337/hR8xHjdLLGQ.jpg)
-
-**2**. Во вкладке **проект** удаляем модуль **Windows**
-[![Скриншот](https://pp.vk.me/c630018/v630018884/4b33e/IozSK3tnjvE.jpg)](https://pp.vk.me/c630018/v630018884/4b33f/36zBS8n8xUI.jpg)
-
-**3**. Открываем папку проекта и удаляем остатки модуля из проекта:
-```
-/src/.data/wsh/
-/src/app/modules/windows/
-```
-
-**4**. Use оставшиеся от модуля:
-```php
-use app\modules\Windows;
-use app\modules\windows\WSH; // Этот класс мог не использоваться
-```
-заменить на
-```php
-use bundle\windows\Windows;
-use bundle\windows\WindowsScriptHost as WSH; // Этот класс мог не использоваться
-```
-
-**5**. Установить пакет расширений по инструкции выше
-
-
