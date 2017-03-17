@@ -518,7 +518,7 @@ Windows::getBatteryInfo() : array
 
 
 **Исключение:** 
-[`WindowsException`](../class:WindowsException)
+[`WindowsException`](../wiki/class:WindowsException)
 
 **Возвращаемые значения:** 
 `array` 
@@ -534,7 +534,7 @@ Windows::getBatteryTimeRemaining() : int
 
 
 **Исключение:** 
-[`WindowsException`](../class:WindowsException)
+[`WindowsException`](../wiki/class:WindowsException)
 
 **Возвращаемые значения:** 
 `int` - миллисекунды. В процессе зарядки АКБ функция может возвращать слишком большие значения 
@@ -550,7 +550,7 @@ Windows::getBatteryPercent() : int
 
 
 **Исключение:** 
-[`WindowsException`](../class:WindowsException)
+[`WindowsException`](../wiki/class:WindowsException)
 
 **Возвращаемые значения:** 
 `int` - Значение от 0 до 100 
@@ -566,7 +566,7 @@ Windows::getBatteryVoltage() : int
 
 
 **Исключение:** 
-[`WindowsException`](../class:WindowsException)
+[`WindowsException`](../wiki/class:WindowsException)
 
 **Возвращаемые значения:** 
 `int` - милливольты 
@@ -582,7 +582,7 @@ Windows::isBatteryCharging() : bool
 
 
 **Исключение:** 
-[`WindowsException`](../class:WindowsException)
+[`WindowsException`](../wiki/class:WindowsException)
 
 **Возвращаемые значения:** 
 `bool` 
@@ -647,7 +647,7 @@ Windows::setBrightnessLevel(int $level, int $time = 1)
  * **int** `$time = 1` - время в миллисекундах, за которое будет изменет уровень яркости 
 
 **Исключение:** 
-[`WindowsException`](../class:WindowsException)
+[`WindowsException`](../wiki/class:WindowsException)
 
 
 
@@ -661,7 +661,7 @@ Windows::getBrightnessLevel() : int
 
 
 **Исключение:** 
-[`WindowsException`](../class:WindowsException)
+[`WindowsException`](../wiki/class:WindowsException)
 
 **Возвращаемые значения:** 
 `int` - уровень яркости от 0 до 100 
@@ -679,7 +679,7 @@ Windows::setVolumeLevel(int $level)
  * **int** `$level` - уровень от 0 до 100 
 
 **Исключение:** 
-[`WindowsException`](../class:WindowsException)
+[`WindowsException`](../wiki/class:WindowsException)
 
 
 
@@ -693,7 +693,7 @@ Windows::getVolumeLevel() : int
 
 
 **Исключение:** 
-[`WindowsException`](../class:WindowsException)
+[`WindowsException`](../wiki/class:WindowsException)
 
 **Возвращаемые значения:** 
 `int` - уровень от 0 до 100 
@@ -711,7 +711,7 @@ Windows::setMute(bool $value)
  * **bool** `$value` 
 
 **Исключение:** 
-[`WindowsException`](../class:WindowsException)
+[`WindowsException`](../wiki/class:WindowsException)
 
 
 
@@ -725,7 +725,7 @@ Windows::getMute() : bool
 
 
 **Исключение:** 
-[`WindowsException`](../class:WindowsException)
+[`WindowsException`](../wiki/class:WindowsException)
 
 **Возвращаемые значения:** 
 `bool` 
