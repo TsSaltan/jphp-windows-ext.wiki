@@ -7,7 +7,7 @@
 ## Классы пакета
 * [Windows](https://github.com/TsSaltan/DevelNext-Windows/wiki/сlass:Windows)
 * [WindowsScriptHost](https://github.com/TsSaltan/DevelNext-Windows/wiki/сlass:WindowsScriptHost)
-* [WindowsExcepton](https://github.com/TsSaltan/DevelNext-Windows/wiki/сlass:WindowsExcepton)
+* [WindowsException](https://github.com/TsSaltan/DevelNext-Windows/wiki/сlass:WindowsException)
 * [Registry](https://github.com/TsSaltan/DevelNext-Windows/wiki/class:Registry)
    * [registryResult](https://github.com/TsSaltan/DevelNext-Windows/wiki/class:result%5CregistryResult)
    * [registryItem](https://github.com/TsSaltan/DevelNext-Windows/wiki/class:result%5CregistryItem)
