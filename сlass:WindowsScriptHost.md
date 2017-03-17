@@ -1,7 +1,5 @@
 # WindowsScriptHost
 * **namespace** [`bundle\windows`](bundle/windows)
-* **parent** [`bundle\asdas\parentClass`](../class:https://github.com/TsSaltan/DevelNext-Windows/tree/bundle/src/vendor/develnext.bundle.windows.WindowsBundle/)
-* **child** [`bundle\asdas\childClass1`](../class:https://github.com/TsSaltan/DevelNext-Windows/tree/bundle/src/vendor/develnext.bundle.windows.WindowsBundle/), [`bundle\asdas\childClass2`](../class:https://github.com/TsSaltan/DevelNext-Windows/tree/bundle/src/vendor/develnext.bundle.windows.WindowsBundle/)
 
 Методы класса позволяют вызывать функции API Windows, выполнять системные скрипты 
 
@@ -30,7 +28,7 @@ WindowsScriptHost::cmd(string $command, array $params = array(), string $charset
  * **string** `$charset = 'cp866'` - кодировка ответа (в командной строке по умолчанию cp866) 
 
 **Исключение:** 
-[`WindowsException`](../class:WindowsException)
+[`WindowsException`](../wiki/class:WindowsException)
 
 **Возвращаемые значения:** 
 `string` 
@@ -48,7 +46,7 @@ WindowsScriptHost::WMIC(string $query) : array
  * **string** `$query` 
 
 **Исключение:** 
-[`WindowsException`](../class:WindowsException)
+[`WindowsException`](../wiki/class:WindowsException)
 
 **Возвращаемые значения:** 
 `array` 
@@ -68,7 +66,7 @@ WindowsScriptHost::PowerShell(string $query, array $params = array(), bool $wait
  * **bool** `$wait = true` - ожидать окончания 
 
 **Исключение:** 
-[`WindowsException`](../class:WindowsException)
+[`WindowsException`](../wiki/class:WindowsException)
 
 **Возвращаемые значения:** 
 `string` 
@@ -86,7 +84,7 @@ WindowsScriptHost::vbScript(string $query) : string
  * **string** `$query` 
 
 **Исключение:** 
-[`WindowsException`](../class:WindowsException)
+[`WindowsException`](../wiki/class:WindowsException)
 
 **Возвращаемые значения:** 
 `string` 
