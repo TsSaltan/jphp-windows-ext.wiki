@@ -29,8 +29,20 @@
 
 
 * **Свойства**
-  * `->`[`$path`](#$path) - Путь к разделу реестра 
+  * `->`[`path`](#path) - Путь к разделу реестра 
 
+
+## Свойства
+    
+### `path`
+
+> **Данное свойство доступно только для чтения!**
+
+Путь к разделу реестра 
+
+**Тип:** `string` 
+
+---
 
 ## Методы
           
@@ -93,7 +105,12 @@ $class->add(string $key, string $value, string $type)
  * **string** `$type` - Тип переменной (REG_SZ|REG_DWORD|REG_BINARY) 
 
 
-
+**Пример использования**
+```php
+$reg = new Registry('HKEY_CURRENT_USER\SOFTWARE\test_from_dn');
+$reg->add('my_key', 'my_value'); // добавление записей
+$reg->add('my_key_2', 'my_value'); 
+```
 
 ---
       
@@ -103,9 +120,11 @@ $class->create()
 ```
 Создать раздел реестра 
 
-
-
-
+**Пример использования**
+```php
+$reg = new Registry('HKEY_CURRENT_USER\SOFTWARE\test_from_dn');
+$reg->create(); // создание ветви
+```
 
 ---
       
@@ -186,6 +205,23 @@ $class->searchValue(string $search, bool $recursive = false, bool $fullEqual = f
 **Возвращаемые значения:** 
 `array` - массив экземпляров класса [`registryResult`](../wiki/class:result\registryResult) 
 
+**Пример использования**
+```php
+$reg = new Registry('HKEY_CURRENT_USER\SOFTWARE\test_from_dn');
+$reg->create(); // создание ветви
+$reg->add('my_key', 'my_value'); // добавление записей
+$reg->add('my_key_2', 'my_value'); 
+$reg->add('my_new_key', 'my_new_value'); 
+ 
+// Поиск по значениям
+$search = $reg->searchValue('my_val*');
+foreach($search as $items){
+	echo '[' . $items->path . "]\n";
+	foreach ($items as $item){
+		echo $item->key . ' = ' . $item->value . "\n";
+	}
+}
+```
 
 ---
       
