@@ -736,5 +736,7 @@ Windows::getMute() : bool
 
 ```
 todo
-add getBIOS
+add 
+getBIOS
+getPrinter
 ```
