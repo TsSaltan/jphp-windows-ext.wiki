@@ -733,3 +733,8 @@ Windows::getMute() : bool
 
 ---
       
+
+```
+todo
+add getBIOS
+```
