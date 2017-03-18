@@ -59,7 +59,7 @@ $class->readFully(bool $recursive = false) : array
 
 
 **Возвращаемые значения:** 
-`array` - массив экземпляров класса [`registryResult`](../class:result\registryResult) 
+`array` - массив экземпляров класса [`registryResult`](../wiki/class:result\registryResult) 
 
 
 ---
@@ -75,7 +75,7 @@ $class->read(string $key) : \registryItem
 
 
 **Возвращаемые значения:** 
-[`registryItem`](../class:registryItem) 
+[`registryItem`](../wiki/class:registryItem) 
 
 
 ---
@@ -159,7 +159,7 @@ $class->search(string $search, bool $recursive = false, bool $fullEqual = false)
 
 
 **Возвращаемые значения:** 
-`array` - массив экземпляров класса [`registryResult`](../class:result\registryResult) 
+`array` - массив экземпляров класса [`registryResult`](../wiki/class:result\registryResult) 
 
 **Пример использования**
 ```php
@@ -183,7 +183,7 @@ $class->searchValue(string $search, bool $recursive = false, bool $fullEqual = f
 
 
 **Возвращаемые значения:** 
-`array` - массив экземпляров класса [`registryResult`](../class:result\registryResult) 
+`array` - массив экземпляров класса [`registryResult`](../wiki/class:result\registryResult) 
 
 
 ---
@@ -199,7 +199,7 @@ Alias __construct
 
 
 **Возвращаемые значения:** 
-[`Registry`](../class:Registry) 
+[`Registry`](../wiki/class:Registry) 
 
 
 ---
@@ -213,7 +213,7 @@ HKEY_CLASSES_ROOT
 
 
 **Возвращаемые значения:** 
-[`Registry`](../class:Registry) 
+[`Registry`](../wiki/class:Registry) 
 
 
 ---
@@ -227,7 +227,7 @@ HKEY_CURRENT_USER
 
 
 **Возвращаемые значения:** 
-[`Registry`](../class:Registry) 
+[`Registry`](../wiki/class:Registry) 
 
 
 ---
@@ -241,7 +241,7 @@ HKEY_LOCAL_MACHINE
 
 
 **Возвращаемые значения:** 
-[`Registry`](../class:Registry) 
+[`Registry`](../wiki/class:Registry) 
 
 
 ---
@@ -255,7 +255,7 @@ HKEY_USERS
 
 
 **Возвращаемые значения:** 
-[`Registry`](../class:Registry) 
+[`Registry`](../wiki/class:Registry) 
 
 
 ---
@@ -269,7 +269,7 @@ HKEY_CURRENT_CONFIG
 
 
 **Возвращаемые значения:** 
-[`Registry`](../class:Registry) 
+[`Registry`](../wiki/class:Registry) 
 
 
 ---
