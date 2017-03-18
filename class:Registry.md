@@ -59,7 +59,7 @@ $class->readFully(bool $recursive = false) : array
 
 
 **Возвращаемые значения:** 
-`array` - массив экземпляров класса [`registryResult`](../wiki/class:result\registryResult) 
+`array` - массив экземпляров класса [`registryResult`](../class:result\registryResult) 
 
 
 ---
@@ -75,7 +75,7 @@ $class->read(string $key) : \registryItem
 
 
 **Возвращаемые значения:** 
-[`registryItem`](../wiki/class:registryItem) 
+[`registryItem`](../class:registryItem) 
 
 
 ---
@@ -159,8 +159,14 @@ $class->search(string $search, bool $recursive = false, bool $fullEqual = false)
 
 
 **Возвращаемые значения:** 
-`array` - массив экземпляров класса [`registryResult`](../wiki/class:result\registryResult) 
+`array` - массив экземпляров класса [`registryResult`](../class:result\registryResult) 
 
+**Пример использования**
+```php
+foreach(Registry::of('HKEY_USERS')->search('S-1-5-21-*') as $item){ 
+    var_dump($item->path); 
+}
+```
 
 ---
       
@@ -177,7 +183,7 @@ $class->searchValue(string $search, bool $recursive = false, bool $fullEqual = f
 
 
 **Возвращаемые значения:** 
-`array` - массив экземпляров класса [`registryResult`](../wiki/class:result\registryResult) 
+`array` - массив экземпляров класса [`registryResult`](../class:result\registryResult) 
 
 
 ---
@@ -193,7 +199,7 @@ Alias __construct
 
 
 **Возвращаемые значения:** 
-[`Registry`](../wiki/class:Registry) 
+[`Registry`](../class:Registry) 
 
 
 ---
@@ -207,7 +213,7 @@ HKEY_CLASSES_ROOT
 
 
 **Возвращаемые значения:** 
-[`Registry`](../wiki/class:Registry) 
+[`Registry`](../class:Registry) 
 
 
 ---
@@ -221,7 +227,7 @@ HKEY_CURRENT_USER
 
 
 **Возвращаемые значения:** 
-[`Registry`](../wiki/class:Registry) 
+[`Registry`](../class:Registry) 
 
 
 ---
@@ -235,7 +241,7 @@ HKEY_LOCAL_MACHINE
 
 
 **Возвращаемые значения:** 
-[`Registry`](../wiki/class:Registry) 
+[`Registry`](../class:Registry) 
 
 
 ---
@@ -249,7 +255,7 @@ HKEY_USERS
 
 
 **Возвращаемые значения:** 
-[`Registry`](../wiki/class:Registry) 
+[`Registry`](../class:Registry) 
 
 
 ---
@@ -263,7 +269,7 @@ HKEY_CURRENT_CONFIG
 
 
 **Возвращаемые значения:** 
-[`Registry`](../wiki/class:Registry) 
+[`Registry`](../class:Registry) 
 
 
 ---
