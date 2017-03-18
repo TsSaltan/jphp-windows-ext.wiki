@@ -1,9 +1,5 @@
 # Task
 * **namespace** [`bundle\windows`](bundle/windows)
-* **parent** [`bundle\asdas\parentClass`](../class:https://github.com/TsSaltan/DevelNext-Windows/tree/bundle/src/vendor/develnext.bundle.windows.WindowsBundle/)
-* **child** [`bundle\asdas\childClass1`](../class:https://github.com/TsSaltan/DevelNext-Windows/tree/bundle/src/vendor/develnext.bundle.windows.WindowsBundle/), [`bundle\asdas\childClass2`](../class:https://github.com/TsSaltan/DevelNext-Windows/tree/bundle/src/vendor/develnext.bundle.windows.WindowsBundle/)
-
- 
 
 ---
 
