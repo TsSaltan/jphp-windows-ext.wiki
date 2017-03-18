@@ -43,9 +43,6 @@ $class = new Registry(string $path)
 **Список параметров:**
  * **string** `$path` - Путь в реестре 
 
-
-
-
 ---
                               
 ### `readFully()`
@@ -60,7 +57,6 @@ $class->readFully(bool $recursive = false) : array
 
 **Возвращаемые значения:** 
 `array` - массив экземпляров класса [`registryResult`](../wiki/class:result\registryResult) 
-
 
 ---
       
@@ -77,6 +73,11 @@ $class->read(string $key) : \registryItem
 **Возвращаемые значения:** 
 [`registryItem`](../wiki/class:registryItem) 
 
+**Пример использования**
+```php
+$version = Registry::of('HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Internet Explorer')->read('Version')->value;
+var_dump('IE Version: ' . $version);
+```
 
 ---
       
