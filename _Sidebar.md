@@ -5,9 +5,9 @@
 * [Тема на форуме](http://community.develstudio.org/showthread.php/13689-Модуль-для-работы-с-ОС-Windows)
 
 ## Классы пакета
-* [Windows](https://github.com/TsSaltan/DevelNext-Windows/wiki/сlass:Windows)
-* [WindowsScriptHost](https://github.com/TsSaltan/DevelNext-Windows/wiki/сlass:WindowsScriptHost)
-* [WindowsException](https://github.com/TsSaltan/DevelNext-Windows/wiki/сlass:WindowsException)
+* [Windows](https://github.com/TsSaltan/DevelNext-Windows/wiki/class:Windows)
+* [WindowsScriptHost](https://github.com/TsSaltan/DevelNext-Windows/wiki/class:WindowsScriptHost)
+* [WindowsException](https://github.com/TsSaltan/DevelNext-Windows/wiki/class:WindowsException)
 * [Registry](https://github.com/TsSaltan/DevelNext-Windows/wiki/class:Registry)
    * [registryResult](https://github.com/TsSaltan/DevelNext-Windows/wiki/class:result%5CregistryResult)
    * [registryItem](https://github.com/TsSaltan/DevelNext-Windows/wiki/class:result%5CregistryItem)
