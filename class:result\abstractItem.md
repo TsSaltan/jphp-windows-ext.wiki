@@ -1,6 +1,6 @@
 # abstractItem
 * **namespace** [`bundle\windows\result`](bundle/windows/result)
-* **child** [`bundle\windows\result\registryItem`](../class:result\registryItem), [`bundle\windows\result\startupItem`](../class:result\startupItem),
+* **child** [`bundle\windows\result\registryItem`](../wiki/class:result\registryItem), [`bundle\windows\result\startupItem`](../wiki/class:result\startupItem),
 
  
 
