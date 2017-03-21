@@ -80,7 +80,6 @@ foreach($tasks as $task){
 echo "opera.exe использует " . $tasks->length() . " процессов \n";
 echo "Используемая память " . round($memory / 1024 / 1024, 3) . " MiB \n";
 echo "Активная вкладка: " . $tab;
-$tasks->kill();
 ```
 
 ---
