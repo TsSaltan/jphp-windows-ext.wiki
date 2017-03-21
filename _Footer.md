@@ -1,1 +1,1 @@
-Wiki актуально для пакета версии 1.0
+**Wiki актуально для пакета [версии 1.1](https://github.com/TsSaltan/DevelNext-Windows/releases/tag/1.1)**
