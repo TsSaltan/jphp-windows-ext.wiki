@@ -61,6 +61,27 @@ Task::find(string $name) : \result\taskResult | false
 **Возвращаемые значения:** 
 [`taskResult`](../wiki/class:result\taskResult) | false 
 
+**Пример использования:** 
+```php
+$tasks = Task::find('explorer.exe');
+$tasks->kill(); // убить процесс
+```
+```php
+$tasks = Task::find('opera.exe');
+
+$tab = null;
+$memory = 0;
+
+foreach($tasks as $task){
+	if(!is_null($task->title))$tab = $task->title;
+	$memory += $task->memory;
+}
+
+echo "opera.exe использует " . $tasks->length() . " процессов \n";
+echo "Используемая память " . round($memory / 1024 / 1024, 3) . " MiB \n";
+echo "Активная вкладка: " . $tab;
+$tasks->kill();
+```
 
 ---
       
