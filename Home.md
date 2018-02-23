@@ -13,3 +13,6 @@
 - Минимальная версия DevelNext 16.7.0 (старые версии не поддерживают синтаксис php 7)
 - Работа с WiFi
 - Оптимизация работы, исправление ошибок
+
+
+todo: дописать wiki [под версию 2.0](https://github.com/TsSaltan/DevelNext-Windows/compare/6399e7df8937be1d4f8bc13ddebf07fed56e4d20...b3e0c39ff09701fbe9ad8472e15ca9676fdbcd91)
