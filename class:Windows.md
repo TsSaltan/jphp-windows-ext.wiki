@@ -782,7 +782,7 @@ Windows::getWallpaper() : UXImage
 
 ### `setWallpaper()`
 ```php
-Windows::setWallpaper()
+Windows::setWallpaper($image)
 ```
 Установить обои
 
