@@ -34,6 +34,7 @@
        * `Windows :: `[`getMAC()`](#getmac) - Получить MAC-адрес сетевой карты 
        * `Windows :: `[`getRAM()`](#getram) - Получить характеристики устройств оперативной памяти 
        * `Windows :: `[`getTotalRAM()`](#gettotalram) - Получить объем оперативной памяти 
+       * `Windows :: `[`getFreeRAM()`](#getfreeram) - Получить объем свободной оперативной памяти
 
 * **Информация о системе**
     * `Windows :: `[`expandEnv()`](#expandenv) - Раскрывает системные переменные (%TEMP%, %APPDATA% и т.д.) 
@@ -56,7 +57,12 @@
     * `Windows :: `[`getVolumeLevel()`](#getvolumelevel) - Получить уровень громкости (Windows 10 only) 
     * `Windows :: `[`setMute()`](#setmute) - Включить / выключить режим "без звука" 
     * `Windows :: `[`getMute()`](#getmute) - Проверить, включен ли режим "без звука" 
-    
+    * `Windows :: `[`extractIcon()`](#extracticon) - Проверить, включен ли режим "без звука" 
+    * `Windows :: `[`getWallpaper()`](#getwallpaper) - Получить изображение с текущими обоями    
+    * `Windows :: `[`setWallpaper()`](#setwallpaper) - Установить обои   
+    * `Windows :: `[`getSystem32()`](#getSystem32) - Путь к системной папке windows\system32  
+    * `Windows :: `[`ping()`](#ping) - Пинг 
+    * `Windows :: `[`isInternetAvaliable()`](#isInternetAvaliable) - Проверить наличие Интернет-соединения 
 
 
 ## Статичные методы
@@ -431,6 +437,19 @@ Windows::getTotalRAM() : int
 `int` 
 
 
+---      
+### `getFreeRAM()`
+```php
+Windows::getFreeRAM() : int 
+```
+Получить объем свободной оперативной памяти (в байтах)
+
+
+
+**Возвращаемые значения:** 
+`int` 
+
+
 ---
       
 ### `getUUID()`
@@ -723,7 +742,6 @@ Windows::getMute() : bool
 ```
 Проверить, включен ли режим "без звука" 
 
-
 **Исключение:** 
 [`WindowsException`](../wiki/class:WindowsException)
 
@@ -731,12 +749,82 @@ Windows::getMute() : bool
 `bool` 
 
 
----
-      
+---     
+ 
+### `extractIcon()`
+```php
+Windows::extractIcon(string $file, string $icon) : bool
+```
+Извлекает и сохраняет отображаемую в проводнике иконку файла
 
+**Список параметров:**
+ * **string** `$file` - Файл, откуда будет извлечена иконка 
+ * **string** `$icon` - Путь для сохранения иконки, поддерживаются форматы PNG, JPG, ICO, GIF 
+
+**Исключение:** 
+[`WindowsException`](../wiki/class:WindowsException)
+
+**Возвращаемые значения:** 
+`bool` 
+
+--- 
+
+### `getWallpaper()`
+```php
+Windows::getWallpaper() : UXImage
 ```
-todo
-add 
-getBIOS
-getPrinter
+Получить изображение с текущими обоями
+
+**Возвращаемые значения:** 
+`UXImage` 
+
+---
+
+### `setWallpaper()`
+```php
+Windows::setWallpaper()
 ```
+Установить обои
+
+**Список параметров:**
+ * **string|UXImage** `$image`
+
+---
+
+### `getSystem32()`
+```php
+Windows::getSystem32() : string 
+```
+Путь к системной папке windows\system32
+
+**Возвращаемые значения:** 
+`string` 
+
+---
+
+### `ping()`
+```php
+Windows::ping(string $domain, int $count = 1, int $length = 32) : array
+```
+Ping
+
+**Список параметров:**
+ * **string** `$domain` - Домен или ip адрес
+ * **int** `$count` - Количество запросов
+ * **int** `$length` - Размер блока
+
+**Возвращаемые значения:** 
+`array` - [min => ms, max => ms, avg => ms, lost => %]
+
+---
+
+### `isInternetAvaliable()`
+```php
+Windows::isInternetAvaliable() : bool
+```
+Проверить наличие Интернет-соединения
+
+**Возвращаемые значения:** 
+`bool` 
+
+---
